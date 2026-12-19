@@ -22,7 +22,7 @@ And I've got plenty more ideas waiting to be built. 😊
 
 Building these projects unfortunately isn't free.
 
-AI-assisted development can consume a significant number of tokens. For example, developing the **DaisyUI component set cost me around $80 in AI tokens alone**.
+AI-assisted development can consume a significant number of tokens. For example, developing the **DaisyUI component set cost me around $180 in AI tokens alone**.
 
 As I build larger component libraries and developer tools, those costs quickly add up.
 
